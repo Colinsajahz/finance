@@ -1,0 +1,20 @@
+
+
+nav {
+    background: rosybrown;
+    text-size-adjust: 16px;
+    text-align: center;
+    height: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+header {
+    text-align: center;
+    background: blue;
+    color: azure;
+}
+body {
+    background: goldenrod;
+    padding: 10px;
+}
