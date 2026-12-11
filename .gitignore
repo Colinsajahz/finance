@@ -10,7 +10,7 @@ app/cards
 app/payments
 app/transactions
 app/settings
-app/login
+# app/login
 
 lib/
 
