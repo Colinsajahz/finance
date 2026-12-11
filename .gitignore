@@ -4,7 +4,7 @@ node_modules/
 # Next.js
 .next/
 out/
-app/dashboard
+# app/dashboard
 app/analytics
 app/cards
 app/payments
