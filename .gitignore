@@ -6,7 +6,7 @@ node_modules/
 out/
 # app/dashboard
 app/analytics
-app/cards
+# app/cards
 app/payments
 app/transactions
 app/settings
