@@ -5,7 +5,7 @@ node_modules/
 .next/
 out/
 # app/dashboard
-app/analytics
+# app/analytics
 # app/cards
 app/payments
 app/transactions
