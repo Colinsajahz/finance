@@ -7,7 +7,7 @@ out/
 # app/dashboard
 # app/analytics
 # app/cards
-app/payments
+# app/payments
 app/transactions
 app/settings
 # app/login
